@@ -1,0 +1,75 @@
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---------------------------------------------------------------------------
+# Testing, coverage, type checking, linting
+# ---------------------------------------------------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------------------
+# Experiment tracking, logs, and model checkpoints
+# ---------------------------------------------------------------------------
+wandb/
+mlruns/
+lightning_logs/
+tensorboard/
+*.log
+
+*.pt
+*.pth
+*.ckpt
+
+# ---------------------------------------------------------------------------
+# Local environment and secrets
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# ---------------------------------------------------------------------------
+# Editors and operating systems
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+[Dd]esktop.ini
+
+# Microsoft Word temporary/lock files
+~$*
+*.docx~
+.~lock.*
+
+# ---------------------------------------------------------------------------
+# Project-specific generated files
+# ---------------------------------------------------------------------------
+# Report build scratch output (the .docx source and figures are tracked)
+report/
+
+# Visualization scratch output
+results/viz/tmp/
