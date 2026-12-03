@@ -1,0 +1,6 @@
+<configuration>
+  <net-file value="C:\Users\Ishaan\Desktop\MARL\visualization\sumo_assets\cross.net.xml"/>
+  <route-files value="C:\Users\Ishaan\Desktop\MARL\results\viz\sumo_scenario\fair_mappo\routes.rou.xml"/>
+  <time><begin value="0"/><end value="202"/></time>
+  <processing><no-step-log value="true"/></processing>
+</configuration>

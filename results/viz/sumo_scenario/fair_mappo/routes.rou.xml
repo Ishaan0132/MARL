@@ -1,0 +1,1110 @@
+<routes>
+    <vType id="demand" length="6" minGap="2" accel="2" decel="4"/>
+    <vType id="relay_dump" length="8" minGap="2" accel="6" decel="6" maxSpeed="40" color="#c62828"/>
+    <vType id="relay_assist" length="8" minGap="2" accel="6" decel="6" maxSpeed="40" color="#1565c0"/>
+    <vType id="relay_contribute" length="8" minGap="2" accel="6" decel="6" maxSpeed="40" color="#f9a825"/>
+    <vehicle id="ra_0_3" type="relay_assist" depart="0">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="agent_0" type="demand" depart="0" color="#2e7d32">
+      <route edges="cout_0"/>
+      <stop lane="cout_0_0" startPos="38" until="2147483647"/>
+    </vehicle>
+    <vehicle id="agent_1" type="demand" depart="0" color="#2e7d32">
+      <route edges="cout_1"/>
+      <stop lane="cout_1_0" startPos="38" until="2147483647"/>
+    </vehicle>
+    <vehicle id="agent_2" type="demand" depart="0" color="#2e7d32">
+      <route edges="cout_2"/>
+      <stop lane="cout_2_0" startPos="38" until="2147483647"/>
+    </vehicle>
+    <vehicle id="agent_3" type="demand" depart="0" color="#1565c0">
+      <route edges="cout_3"/>
+      <stop lane="cout_3_0" startPos="38" until="2147483647"/>
+    </vehicle>
+    <vehicle id="d0_0_1" type="demand" depart="1" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="3"/>
+    </vehicle>
+    <vehicle id="d0_1_1" type="demand" depart="1" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="6"/>
+    </vehicle>
+    <vehicle id="ra_1_3" type="relay_assist" depart="1">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d1_2_2" type="demand" depart="2" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="5"/>
+    </vehicle>
+    <vehicle id="ra_2_3" type="relay_assist" depart="2">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_3_3" type="relay_assist" depart="3">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_4_3" type="relay_assist" depart="4">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="ra_5_3" type="relay_assist" depart="5">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_6_3" type="relay_assist" depart="6">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_3_7" type="demand" depart="7" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="8"/>
+    </vehicle>
+    <vehicle id="ra_7_3" type="relay_assist" depart="7">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_8_3" type="relay_assist" depart="8">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_4_9" type="demand" depart="9" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="11"/>
+    </vehicle>
+    <vehicle id="d0_5_9" type="demand" depart="9" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="11"/>
+    </vehicle>
+    <vehicle id="ra_9_3" type="relay_assist" depart="9">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_10_3" type="relay_assist" depart="10">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_11_3" type="relay_assist" depart="11">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d1_6_12" type="demand" depart="12" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="15"/>
+    </vehicle>
+    <vehicle id="d3_7_12" type="demand" depart="12" color="#606060">
+      <route edges="in_3 cin_3"/>
+      <stop lane="in_3_0" startPos="80" until="2147483647"/>
+    </vehicle>
+    <vehicle id="ra_12_3" type="relay_assist" depart="12">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="ra_13_3" type="relay_assist" depart="13">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="d0_8_14" type="demand" depart="14" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="17"/>
+    </vehicle>
+    <vehicle id="d2_9_14" type="demand" depart="14" color="#606060">
+      <route edges="in_2 cin_2"/>
+      <stop lane="in_2_0" startPos="80" until="16"/>
+    </vehicle>
+    <vehicle id="ra_14_3" type="relay_assist" depart="14">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_15_3" type="relay_assist" depart="15">
+      <route edges="in_3 cin_3 cout_2"/>
+    </vehicle>
+    <vehicle id="ra_16_3" type="relay_assist" depart="16">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_17_3" type="relay_assist" depart="17">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_18_3" type="relay_assist" depart="18">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d1_10_19" type="demand" depart="19" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="20"/>
+    </vehicle>
+    <vehicle id="ra_19_3" type="relay_assist" depart="19">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="ra_20_3" type="relay_assist" depart="20">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="ra_21_3" type="relay_assist" depart="21">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_11_22" type="demand" depart="22" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="23"/>
+    </vehicle>
+    <vehicle id="ra_22_3" type="relay_assist" depart="22">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d2_12_23" type="demand" depart="23" color="#606060">
+      <route edges="in_2 cin_2"/>
+      <stop lane="in_2_0" startPos="80" until="24"/>
+    </vehicle>
+    <vehicle id="ra_23_3" type="relay_assist" depart="23">
+      <route edges="in_3 cin_3 cout_2"/>
+    </vehicle>
+    <vehicle id="ra_24_3" type="relay_assist" depart="24">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d3_13_25" type="demand" depart="25" color="#606060">
+      <route edges="in_3 cin_3"/>
+      <stop lane="in_3_0" startPos="80" until="2147483647"/>
+    </vehicle>
+    <vehicle id="ra_25_3" type="relay_assist" depart="25">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_26_3" type="relay_assist" depart="26">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d3_14_27" type="demand" depart="27" color="#606060">
+      <route edges="in_3 cin_3"/>
+      <stop lane="in_3_0" startPos="80" until="2147483647"/>
+    </vehicle>
+    <vehicle id="ra_27_3" type="relay_assist" depart="27">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_15_28" type="demand" depart="28" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="29"/>
+    </vehicle>
+    <vehicle id="d0_16_28" type="demand" depart="28" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="30"/>
+    </vehicle>
+    <vehicle id="d3_17_28" type="demand" depart="28" color="#606060">
+      <route edges="in_3 cin_3"/>
+      <stop lane="in_3_0" startPos="80" until="2147483647"/>
+    </vehicle>
+    <vehicle id="ra_28_3" type="relay_assist" depart="28">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_29_3" type="relay_assist" depart="29">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_30_3" type="relay_assist" depart="30">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_31_3" type="relay_assist" depart="31">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_18_32" type="demand" depart="32" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="37"/>
+    </vehicle>
+    <vehicle id="ra_32_3" type="relay_assist" depart="32">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d2_19_33" type="demand" depart="33" color="#606060">
+      <route edges="in_2 cin_2"/>
+      <stop lane="in_2_0" startPos="80" until="35"/>
+    </vehicle>
+    <vehicle id="ra_33_3" type="relay_assist" depart="33">
+      <route edges="in_3 cin_3 cout_2"/>
+    </vehicle>
+    <vehicle id="d3_20_34" type="demand" depart="34" color="#606060">
+      <route edges="in_3 cin_3"/>
+      <stop lane="in_3_0" startPos="80" until="2147483647"/>
+    </vehicle>
+    <vehicle id="ra_34_3" type="relay_assist" depart="34">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_35_3" type="relay_assist" depart="35">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d1_21_36" type="demand" depart="36" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="38"/>
+    </vehicle>
+    <vehicle id="d3_22_36" type="demand" depart="36" color="#606060">
+      <route edges="in_3 cin_3"/>
+      <stop lane="in_3_0" startPos="80" until="2147483647"/>
+    </vehicle>
+    <vehicle id="ra_36_3" type="relay_assist" depart="36">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d3_23_37" type="demand" depart="37" color="#606060">
+      <route edges="in_3 cin_3"/>
+      <stop lane="in_3_0" startPos="80" until="2147483647"/>
+    </vehicle>
+    <vehicle id="d3_24_37" type="demand" depart="37" color="#606060">
+      <route edges="in_3 cin_3"/>
+      <stop lane="in_3_0" startPos="80" until="2147483647"/>
+    </vehicle>
+    <vehicle id="ra_37_3" type="relay_assist" depart="37">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="ra_38_3" type="relay_assist" depart="38">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_25_39" type="demand" depart="39" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="42"/>
+    </vehicle>
+    <vehicle id="ra_39_3" type="relay_assist" depart="39">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_26_40" type="demand" depart="40" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="43"/>
+    </vehicle>
+    <vehicle id="ra_40_3" type="relay_assist" depart="40">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d1_27_41" type="demand" depart="41" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="44"/>
+    </vehicle>
+    <vehicle id="d2_28_41" type="demand" depart="41" color="#606060">
+      <route edges="in_2 cin_2"/>
+      <stop lane="in_2_0" startPos="80" until="46"/>
+    </vehicle>
+    <vehicle id="ra_41_3" type="relay_assist" depart="41">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_42_3" type="relay_assist" depart="42">
+      <route edges="in_3 cin_3 cout_2"/>
+    </vehicle>
+    <vehicle id="ra_43_3" type="relay_assist" depart="43">
+      <route edges="in_3 cin_3 cout_2"/>
+    </vehicle>
+    <vehicle id="ra_44_3" type="relay_assist" depart="44">
+      <route edges="in_3 cin_3 cout_2"/>
+    </vehicle>
+    <vehicle id="d2_29_45" type="demand" depart="45" color="#606060">
+      <route edges="in_2 cin_2"/>
+      <stop lane="in_2_0" startPos="80" until="47"/>
+    </vehicle>
+    <vehicle id="ra_45_3" type="relay_assist" depart="45">
+      <route edges="in_3 cin_3 cout_2"/>
+    </vehicle>
+    <vehicle id="ra_46_3" type="relay_assist" depart="46">
+      <route edges="in_3 cin_3 cout_2"/>
+    </vehicle>
+    <vehicle id="d1_30_47" type="demand" depart="47" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="49"/>
+    </vehicle>
+    <vehicle id="ra_47_3" type="relay_assist" depart="47">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="ra_48_3" type="relay_assist" depart="48">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="ra_49_3" type="relay_assist" depart="49">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d1_31_50" type="demand" depart="50" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="51"/>
+    </vehicle>
+    <vehicle id="ra_50_3" type="relay_assist" depart="50">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="ra_51_3" type="relay_assist" depart="51">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_52_3" type="relay_assist" depart="52">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_32_53" type="demand" depart="53" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="54"/>
+    </vehicle>
+    <vehicle id="d0_33_53" type="demand" depart="53" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="55"/>
+    </vehicle>
+    <vehicle id="ra_53_3" type="relay_assist" depart="53">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_54_3" type="relay_assist" depart="54">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_55_3" type="relay_assist" depart="55">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_34_56" type="demand" depart="56" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="62"/>
+    </vehicle>
+    <vehicle id="d1_35_56" type="demand" depart="56" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="59"/>
+    </vehicle>
+    <vehicle id="ra_56_3" type="relay_assist" depart="56">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="ra_57_3" type="relay_assist" depart="57">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_58_3" type="relay_assist" depart="58">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="ra_59_3" type="relay_assist" depart="59">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_60_3" type="relay_assist" depart="60">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d2_36_61" type="demand" depart="61" color="#606060">
+      <route edges="in_2 cin_2"/>
+      <stop lane="in_2_0" startPos="80" until="62"/>
+    </vehicle>
+    <vehicle id="d2_37_61" type="demand" depart="61" color="#606060">
+      <route edges="in_2 cin_2"/>
+      <stop lane="in_2_0" startPos="80" until="62"/>
+    </vehicle>
+    <vehicle id="ra_61_3" type="relay_assist" depart="61">
+      <route edges="in_3 cin_3 cout_2"/>
+    </vehicle>
+    <vehicle id="d1_38_62" type="demand" depart="62" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="63"/>
+    </vehicle>
+    <vehicle id="ra_62_3" type="relay_assist" depart="62">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="d0_39_63" type="demand" depart="63" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="70"/>
+    </vehicle>
+    <vehicle id="ra_63_3" type="relay_assist" depart="63">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_40_64" type="demand" depart="64" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="71"/>
+    </vehicle>
+    <vehicle id="ra_64_3" type="relay_assist" depart="64">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_65_3" type="relay_assist" depart="65">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_66_3" type="relay_assist" depart="66">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_41_67" type="demand" depart="67" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="75"/>
+    </vehicle>
+    <vehicle id="ra_67_3" type="relay_assist" depart="67">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_68_3" type="relay_assist" depart="68">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_69_3" type="relay_assist" depart="69">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_70_3" type="relay_assist" depart="70">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_71_3" type="relay_assist" depart="71">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_72_3" type="relay_assist" depart="72">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d1_42_73" type="demand" depart="73" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="82"/>
+    </vehicle>
+    <vehicle id="ra_73_3" type="relay_assist" depart="73">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="ra_74_3" type="relay_assist" depart="74">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="ra_75_3" type="relay_assist" depart="75">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="d0_43_76" type="demand" depart="76" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="77"/>
+    </vehicle>
+    <vehicle id="d2_44_76" type="demand" depart="76" color="#606060">
+      <route edges="in_2 cin_2"/>
+      <stop lane="in_2_0" startPos="80" until="77"/>
+    </vehicle>
+    <vehicle id="ra_76_3" type="relay_assist" depart="76">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_77_3" type="relay_assist" depart="77">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="d1_45_78" type="demand" depart="78" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="82"/>
+    </vehicle>
+    <vehicle id="ra_78_3" type="relay_assist" depart="78">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="d0_46_79" type="demand" depart="79" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="80"/>
+    </vehicle>
+    <vehicle id="d0_47_79" type="demand" depart="79" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="81"/>
+    </vehicle>
+    <vehicle id="d1_48_79" type="demand" depart="79" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="84"/>
+    </vehicle>
+    <vehicle id="ra_79_3" type="relay_assist" depart="79">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="ra_80_3" type="relay_assist" depart="80">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="ra_81_3" type="relay_assist" depart="81">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="ra_82_3" type="relay_assist" depart="82">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="d1_49_83" type="demand" depart="83" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="85"/>
+    </vehicle>
+    <vehicle id="ra_83_3" type="relay_assist" depart="83">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="d0_50_84" type="demand" depart="84" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="85"/>
+    </vehicle>
+    <vehicle id="d2_51_84" type="demand" depart="84" color="#606060">
+      <route edges="in_2 cin_2"/>
+      <stop lane="in_2_0" startPos="80" until="85"/>
+    </vehicle>
+    <vehicle id="ra_84_3" type="relay_assist" depart="84">
+      <route edges="in_3 cin_3 cout_2"/>
+    </vehicle>
+    <vehicle id="ra_85_3" type="relay_assist" depart="85">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_52_86" type="demand" depart="86" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="89"/>
+    </vehicle>
+    <vehicle id="d0_53_86" type="demand" depart="86" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="90"/>
+    </vehicle>
+    <vehicle id="ra_86_3" type="relay_assist" depart="86">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_87_3" type="relay_assist" depart="87">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_88_3" type="relay_assist" depart="88">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_89_3" type="relay_assist" depart="89">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d1_54_90" type="demand" depart="90" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="91"/>
+    </vehicle>
+    <vehicle id="d2_55_90" type="demand" depart="90" color="#606060">
+      <route edges="in_2 cin_2"/>
+      <stop lane="in_2_0" startPos="80" until="92"/>
+    </vehicle>
+    <vehicle id="ra_90_3" type="relay_assist" depart="90">
+      <route edges="in_3 cin_3 cout_2"/>
+    </vehicle>
+    <vehicle id="d2_56_91" type="demand" depart="91" color="#606060">
+      <route edges="in_2 cin_2"/>
+      <stop lane="in_2_0" startPos="80" until="93"/>
+    </vehicle>
+    <vehicle id="ra_91_3" type="relay_assist" depart="91">
+      <route edges="in_3 cin_3 cout_2"/>
+    </vehicle>
+    <vehicle id="ra_92_3" type="relay_assist" depart="92">
+      <route edges="in_3 cin_3 cout_2"/>
+    </vehicle>
+    <vehicle id="d0_57_93" type="demand" depart="93" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="98"/>
+    </vehicle>
+    <vehicle id="d1_58_93" type="demand" depart="93" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="94"/>
+    </vehicle>
+    <vehicle id="d1_59_93" type="demand" depart="93" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="96"/>
+    </vehicle>
+    <vehicle id="ra_93_3" type="relay_assist" depart="93">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="ra_94_3" type="relay_assist" depart="94">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="d0_60_95" type="demand" depart="95" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="101"/>
+    </vehicle>
+    <vehicle id="d0_61_95" type="demand" depart="95" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="101"/>
+    </vehicle>
+    <vehicle id="ra_95_3" type="relay_assist" depart="95">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_96_3" type="relay_assist" depart="96">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_97_3" type="relay_assist" depart="97">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_98_3" type="relay_assist" depart="98">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d1_62_99" type="demand" depart="99" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="100"/>
+    </vehicle>
+    <vehicle id="d1_63_99" type="demand" depart="99" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="101"/>
+    </vehicle>
+    <vehicle id="ra_99_3" type="relay_assist" depart="99">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_64_100" type="demand" depart="100" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="103"/>
+    </vehicle>
+    <vehicle id="ra_100_3" type="relay_assist" depart="100">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_101_3" type="relay_assist" depart="101">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_102_3" type="relay_assist" depart="102">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_103_3" type="relay_assist" depart="103">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_65_104" type="demand" depart="104" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="108"/>
+    </vehicle>
+    <vehicle id="ra_104_3" type="relay_assist" depart="104">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d2_66_105" type="demand" depart="105" color="#606060">
+      <route edges="in_2 cin_2"/>
+      <stop lane="in_2_0" startPos="80" until="106"/>
+    </vehicle>
+    <vehicle id="ra_105_3" type="relay_assist" depart="105">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_106_3" type="relay_assist" depart="106">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_107_3" type="relay_assist" depart="107">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_108_3" type="relay_assist" depart="108">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_67_109" type="demand" depart="109" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="111"/>
+    </vehicle>
+    <vehicle id="ra_109_3" type="relay_assist" depart="109">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_68_110" type="demand" depart="110" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="113"/>
+    </vehicle>
+    <vehicle id="ra_110_3" type="relay_assist" depart="110">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_111_3" type="relay_assist" depart="111">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d1_69_112" type="demand" depart="112" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="115"/>
+    </vehicle>
+    <vehicle id="ra_112_3" type="relay_assist" depart="112">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="d1_70_113" type="demand" depart="113" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="115"/>
+    </vehicle>
+    <vehicle id="ra_113_3" type="relay_assist" depart="113">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="d0_71_114" type="demand" depart="114" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="115"/>
+    </vehicle>
+    <vehicle id="d1_72_114" type="demand" depart="114" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="117"/>
+    </vehicle>
+    <vehicle id="ra_114_3" type="relay_assist" depart="114">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="ra_115_3" type="relay_assist" depart="115">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="d0_73_116" type="demand" depart="116" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="117"/>
+    </vehicle>
+    <vehicle id="d1_74_116" type="demand" depart="116" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="118"/>
+    </vehicle>
+    <vehicle id="ra_116_3" type="relay_assist" depart="116">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="ra_117_3" type="relay_assist" depart="117">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="d2_75_118" type="demand" depart="118" color="#606060">
+      <route edges="in_2 cin_2"/>
+      <stop lane="in_2_0" startPos="80" until="119"/>
+    </vehicle>
+    <vehicle id="ra_118_3" type="relay_assist" depart="118">
+      <route edges="in_3 cin_3 cout_2"/>
+    </vehicle>
+    <vehicle id="d0_76_119" type="demand" depart="119" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="123"/>
+    </vehicle>
+    <vehicle id="ra_119_3" type="relay_assist" depart="119">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_120_3" type="relay_assist" depart="120">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_77_121" type="demand" depart="121" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="125"/>
+    </vehicle>
+    <vehicle id="ra_121_3" type="relay_assist" depart="121">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_122_3" type="relay_assist" depart="122">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_123_3" type="relay_assist" depart="123">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_78_124" type="demand" depart="124" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="128"/>
+    </vehicle>
+    <vehicle id="d1_79_124" type="demand" depart="124" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="126"/>
+    </vehicle>
+    <vehicle id="d1_80_124" type="demand" depart="124" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="126"/>
+    </vehicle>
+    <vehicle id="ra_124_3" type="relay_assist" depart="124">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d1_81_125" type="demand" depart="125" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="127"/>
+    </vehicle>
+    <vehicle id="ra_125_3" type="relay_assist" depart="125">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="ra_126_3" type="relay_assist" depart="126">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="ra_127_3" type="relay_assist" depart="127">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d2_82_128" type="demand" depart="128" color="#606060">
+      <route edges="in_2 cin_2"/>
+      <stop lane="in_2_0" startPos="80" until="129"/>
+    </vehicle>
+    <vehicle id="ra_128_3" type="relay_assist" depart="128">
+      <route edges="in_3 cin_3 cout_2"/>
+    </vehicle>
+    <vehicle id="d0_83_129" type="demand" depart="129" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="131"/>
+    </vehicle>
+    <vehicle id="d1_84_129" type="demand" depart="129" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="130"/>
+    </vehicle>
+    <vehicle id="ra_129_3" type="relay_assist" depart="129">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_85_130" type="demand" depart="130" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="132"/>
+    </vehicle>
+    <vehicle id="d0_86_130" type="demand" depart="130" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="136"/>
+    </vehicle>
+    <vehicle id="ra_130_3" type="relay_assist" depart="130">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_131_3" type="relay_assist" depart="131">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_132_3" type="relay_assist" depart="132">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_87_133" type="demand" depart="133" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="139"/>
+    </vehicle>
+    <vehicle id="ra_133_3" type="relay_assist" depart="133">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_134_3" type="relay_assist" depart="134">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_135_3" type="relay_assist" depart="135">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d2_88_136" type="demand" depart="136" color="#606060">
+      <route edges="in_2 cin_2"/>
+      <stop lane="in_2_0" startPos="80" until="138"/>
+    </vehicle>
+    <vehicle id="ra_136_3" type="relay_assist" depart="136">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d2_89_137" type="demand" depart="137" color="#606060">
+      <route edges="in_2 cin_2"/>
+      <stop lane="in_2_0" startPos="80" until="140"/>
+    </vehicle>
+    <vehicle id="ra_137_3" type="relay_assist" depart="137">
+      <route edges="in_3 cin_3 cout_2"/>
+    </vehicle>
+    <vehicle id="d0_90_138" type="demand" depart="138" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="141"/>
+    </vehicle>
+    <vehicle id="ra_138_3" type="relay_assist" depart="138">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_139_3" type="relay_assist" depart="139">
+      <route edges="in_3 cin_3 cout_2"/>
+    </vehicle>
+    <vehicle id="d0_91_140" type="demand" depart="140" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="141"/>
+    </vehicle>
+    <vehicle id="d0_92_140" type="demand" depart="140" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="142"/>
+    </vehicle>
+    <vehicle id="ra_140_3" type="relay_assist" depart="140">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_141_3" type="relay_assist" depart="141">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_142_3" type="relay_assist" depart="142">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_93_143" type="demand" depart="143" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="148"/>
+    </vehicle>
+    <vehicle id="ra_143_3" type="relay_assist" depart="143">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_144_3" type="relay_assist" depart="144">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_94_145" type="demand" depart="145" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="152"/>
+    </vehicle>
+    <vehicle id="ra_145_3" type="relay_assist" depart="145">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_95_146" type="demand" depart="146" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="155"/>
+    </vehicle>
+    <vehicle id="d1_96_146" type="demand" depart="146" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="148"/>
+    </vehicle>
+    <vehicle id="ra_146_3" type="relay_assist" depart="146">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_147_3" type="relay_assist" depart="147">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_148_3" type="relay_assist" depart="148">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d1_97_149" type="demand" depart="149" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="152"/>
+    </vehicle>
+    <vehicle id="ra_149_3" type="relay_assist" depart="149">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_150_3" type="relay_assist" depart="150">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_98_151" type="demand" depart="151" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="164"/>
+    </vehicle>
+    <vehicle id="d1_99_151" type="demand" depart="151" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="153"/>
+    </vehicle>
+    <vehicle id="ra_151_3" type="relay_assist" depart="151">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_152_3" type="relay_assist" depart="152">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_153_3" type="relay_assist" depart="153">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_154_3" type="relay_assist" depart="154">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d1_100_155" type="demand" depart="155" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="157"/>
+    </vehicle>
+    <vehicle id="ra_155_3" type="relay_assist" depart="155">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_101_156" type="demand" depart="156" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="165"/>
+    </vehicle>
+    <vehicle id="ra_156_3" type="relay_assist" depart="156">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_157_3" type="relay_assist" depart="157">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_158_3" type="relay_assist" depart="158">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_102_159" type="demand" depart="159" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="169"/>
+    </vehicle>
+    <vehicle id="d1_103_159" type="demand" depart="159" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="160"/>
+    </vehicle>
+    <vehicle id="ra_159_3" type="relay_assist" depart="159">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d2_104_160" type="demand" depart="160" color="#606060">
+      <route edges="in_2 cin_2"/>
+      <stop lane="in_2_0" startPos="80" until="163"/>
+    </vehicle>
+    <vehicle id="ra_160_3" type="relay_assist" depart="160">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_161_3" type="relay_assist" depart="161">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_162_3" type="relay_assist" depart="162">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_105_163" type="demand" depart="163" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="171"/>
+    </vehicle>
+    <vehicle id="ra_163_3" type="relay_assist" depart="163">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_164_3" type="relay_assist" depart="164">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_165_3" type="relay_assist" depart="165">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_166_3" type="relay_assist" depart="166">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d1_106_167" type="demand" depart="167" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="168"/>
+    </vehicle>
+    <vehicle id="ra_167_3" type="relay_assist" depart="167">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_168_3" type="relay_assist" depart="168">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_169_3" type="relay_assist" depart="169">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_107_170" type="demand" depart="170" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="174"/>
+    </vehicle>
+    <vehicle id="ra_170_3" type="relay_assist" depart="170">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_171_3" type="relay_assist" depart="171">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_172_3" type="relay_assist" depart="172">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d1_108_173" type="demand" depart="173" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="175"/>
+    </vehicle>
+    <vehicle id="d1_109_173" type="demand" depart="173" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="176"/>
+    </vehicle>
+    <vehicle id="ra_173_3" type="relay_assist" depart="173">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="ra_174_3" type="relay_assist" depart="174">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="d2_110_175" type="demand" depart="175" color="#606060">
+      <route edges="in_2 cin_2"/>
+      <stop lane="in_2_0" startPos="80" until="176"/>
+    </vehicle>
+    <vehicle id="d2_111_175" type="demand" depart="175" color="#606060">
+      <route edges="in_2 cin_2"/>
+      <stop lane="in_2_0" startPos="80" until="177"/>
+    </vehicle>
+    <vehicle id="ra_175_3" type="relay_assist" depart="175">
+      <route edges="in_3 cin_3 cout_2"/>
+    </vehicle>
+    <vehicle id="d0_112_176" type="demand" depart="176" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="177"/>
+    </vehicle>
+    <vehicle id="ra_176_3" type="relay_assist" depart="176">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_177_3" type="relay_assist" depart="177">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_113_178" type="demand" depart="178" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="179"/>
+    </vehicle>
+    <vehicle id="ra_178_3" type="relay_assist" depart="178">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_179_3" type="relay_assist" depart="179">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_180_3" type="relay_assist" depart="180">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_181_3" type="relay_assist" depart="181">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_182_3" type="relay_assist" depart="182">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_183_3" type="relay_assist" depart="183">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d1_114_184" type="demand" depart="184" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="185"/>
+    </vehicle>
+    <vehicle id="ra_184_3" type="relay_assist" depart="184">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="d0_115_185" type="demand" depart="185" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="186"/>
+    </vehicle>
+    <vehicle id="ra_185_3" type="relay_assist" depart="185">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_186_3" type="relay_assist" depart="186">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_187_3" type="relay_assist" depart="187">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_188_3" type="relay_assist" depart="188">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_116_189" type="demand" depart="189" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="190"/>
+    </vehicle>
+    <vehicle id="ra_189_3" type="relay_assist" depart="189">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d1_117_190" type="demand" depart="190" color="#606060">
+      <route edges="in_1 cin_1"/>
+      <stop lane="in_1_0" startPos="80" until="192"/>
+    </vehicle>
+    <vehicle id="ra_190_3" type="relay_assist" depart="190">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="ra_191_3" type="relay_assist" depart="191">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="ra_192_3" type="relay_assist" depart="192">
+      <route edges="in_3 cin_3 cout_1"/>
+    </vehicle>
+    <vehicle id="ra_193_3" type="relay_assist" depart="193">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_194_3" type="relay_assist" depart="194">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d0_118_195" type="demand" depart="195" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="196"/>
+    </vehicle>
+    <vehicle id="d0_119_195" type="demand" depart="195" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="198"/>
+    </vehicle>
+    <vehicle id="d0_120_195" type="demand" depart="195" color="#606060">
+      <route edges="in_0 cin_0"/>
+      <stop lane="in_0_0" startPos="80" until="2147483647"/>
+    </vehicle>
+    <vehicle id="ra_195_3" type="relay_assist" depart="195">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_196_3" type="relay_assist" depart="196">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="d2_121_197" type="demand" depart="197" color="#606060">
+      <route edges="in_2 cin_2"/>
+      <stop lane="in_2_0" startPos="80" until="199"/>
+    </vehicle>
+    <vehicle id="ra_197_3" type="relay_assist" depart="197">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+    <vehicle id="ra_198_3" type="relay_assist" depart="198">
+      <route edges="in_3 cin_3 cout_2"/>
+    </vehicle>
+    <vehicle id="ra_199_3" type="relay_assist" depart="199">
+      <route edges="in_3 cin_3 cout_0"/>
+    </vehicle>
+</routes>
