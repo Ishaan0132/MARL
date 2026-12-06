@@ -91,6 +91,7 @@ def test_render_gif(short_record, tmp_path):
 
 
 def test_traci_replay(short_record, tmp_path):
+    pytest.importorskip("traci")
     if shutil.which("sumo") is None and not os.environ.get("SUMO_HOME"):
         pytest.skip("SUMO binary not installed")
     rec = replay_in_sumo(dict(short_record), work_dir=str(tmp_path))

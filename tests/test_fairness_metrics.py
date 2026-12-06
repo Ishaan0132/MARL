@@ -112,6 +112,21 @@ class TestProperties:
         assert agg["cvr"] == pytest.approx(0.5)
         assert agg["min_reward"] == pytest.approx((10.0 + 0.0) / 2)
 
+    def test_aggregate_variation_keys(self):
+        eps = [[10.0, 10.0, 10.0, 10.0], [0.0, 0.0, 0.0, 40.0]]
+        agg = aggregate_episode_metrics(eps, epsilon=0.12)
+        for k in ("social_welfare", "gini", "jain", "min_reward", "variance"):
+            assert k + "_std" in agg and k + "_cv" in agg
+            assert k + "_min" in agg and k + "_max" in agg
+        # social welfare is 40 in both episodes -> zero spread, cv guarded to 0
+        assert agg["social_welfare_std"] == pytest.approx(0.0)
+        assert agg["social_welfare_cv"] == pytest.approx(0.0)
+        assert agg["social_welfare_min"] == pytest.approx(40.0)
+        assert agg["social_welfare_max"] == pytest.approx(40.0)
+        # gini varies: 0.0 vs 0.75 -> std 0.375, cv = 0.375/0.375 = 1
+        assert agg["gini_std"] == pytest.approx(0.375)
+        assert agg["gini_cv"] == pytest.approx(1.0)
+
     def test_rejects_bad_input(self):
         with pytest.raises(ValueError):
             gini_coefficient([1.0, float("nan")])

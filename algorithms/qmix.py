@@ -110,7 +110,7 @@ class QMIXAgent(BaseMARLAgent):
                 for p, pt in zip(self.mixer.parameters(), self.mixer_target.parameters()):
                     pt.mul_(1 - tau).add_(tau * p)
 
-            total_loss += float(loss)
+            total_loss += float(loss.detach())
             n_batches += 1
         return {"qmix_loss": total_loss / max(1, n_batches),
                 "epsilon": self.epsilon}

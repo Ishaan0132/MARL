@@ -128,7 +128,8 @@ def main() -> None:
               os.path.join(out_dir, "pilot_results.json"))
     plot_curves(results, os.path.join(out_dir, "training_curves.png"),
                 os.path.join(out_dir, "lambda_trace.png"))
-    with open(os.path.join(out_dir, "pilot_table.md"), "w") as fh:
+    with open(os.path.join(out_dir, "pilot_table.md"), "w",
+              encoding="utf-8") as fh:
         fh.write("## Initial Single-Seed Pilot Run (seed=42, 260 episodes, "
                  "25 eval episodes, eps=0.12)\n\n" + print_table(results) + "\n")
     print(f"\nsaved results to {out_dir}")

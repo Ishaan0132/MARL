@@ -24,8 +24,11 @@ dual cost critic, analytic Gini-gradient weights, and projected dual ascent.
 | --- | --- |
 | Springer-format report (12 pages) | `report/IshaanShaikh_ConstrainedMARL.docx` |
 | PDF preview | `report/IshaanShaikh_ConstrainedMARL.pdf` |
+| Project presentation (17 slides) | `report/IshaanShaikh_FairMAPPO.pptx` |
 | Report document builder | `report/build_report.py` |
 | Figure generator | `report/make_figures.py` |
+| Presentation builder | `report/build_deck.py` |
+| Presentation figure generator | `report/make_deck_figures.py` |
 | Patched, macro-free template | `report/_template.docx` |
 
 The report uses the Springer proceedings template in `report/` and describes the
@@ -93,6 +96,17 @@ python report/build_report.py
 
 `build_report.py` reads `report/_template.docx` and writes
 `report/IshaanShaikh_ConstrainedMARL.docx`.
+
+The presentation uses a separate, deck-native figure set in the same cream and
+brown palette:
+
+```bash
+python report/make_deck_figures.py
+python report/build_deck.py
+```
+
+`build_deck.py` writes `report/IshaanShaikh_FairMAPPO.pptx` and reads the six
+PNG assets in `report/deck_assets/`.
 
 ## Experimental protocol
 

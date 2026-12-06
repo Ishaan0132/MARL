@@ -71,5 +71,3 @@ Thumbs.db
 # Report build scratch output (the .docx source and figures are tracked)
 report/
 
-# Visualization scratch output
-results/viz/tmp/

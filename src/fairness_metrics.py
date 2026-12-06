@@ -141,13 +141,26 @@ def aggregate_episode_metrics(episode_returns: Iterable[Sequence[float]],
 
     Every statistic is averaged over episodes except the constraint violation
     rate, which is the fraction of episodes breaching the threshold.
+
+    Variation is reported alongside each mean: ``<key>_std`` (population std
+    across episodes), ``<key>_min``, ``<key>_max`` and ``<key>_cv`` (std
+    divided by |mean|, 0 when the mean is 0) for the five return-vector
+    statistics.
     """
     eps = [_as_array(r) for r in episode_returns]
     if not eps:
         raise ValueError("aggregate_episode_metrics requires at least one episode")
     snaps = [fairness_snapshot(r, epsilon, metric) for r in eps]
     keys = ["social_welfare", "min_reward", "gini", "jain", "variance"]
-    agg = {k: float(np.mean([s[k] for s in snaps])) for k in keys}
+    agg: Dict[str, float] = {}
+    for k in keys:
+        vals = np.array([s[k] for s in snaps], dtype=np.float64)
+        agg[k] = float(vals.mean())
+        std = float(vals.std())
+        agg[k + "_std"] = std
+        agg[k + "_min"] = float(vals.min())
+        agg[k + "_max"] = float(vals.max())
+        agg[k + "_cv"] = std / abs(agg[k]) if abs(agg[k]) > 1e-12 else 0.0
     if epsilon is not None:
         agg["cvr"] = float(np.mean([s["violated"] for s in snaps]))
     return agg

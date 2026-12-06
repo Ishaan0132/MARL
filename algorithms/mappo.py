@@ -119,9 +119,9 @@ class MAPPOAgent(BaseMARLAgent):
                 nn.utils.clip_grad_norm_(self.critic.parameters(), hp["grad_clip"])
                 self.opt_critic.step()
 
-                stats["actor_loss"] += float(actor_loss)
-                stats["critic_loss"] += float(critic_loss)
-                stats["entropy"] += float(dist.entropy().mean())
+                stats["actor_loss"] += float(actor_loss.detach())
+                stats["critic_loss"] += float(critic_loss.detach())
+                stats["entropy"] += float(dist.entropy().mean().detach())
                 steps += 1
         k = max(1, steps)
         return {key: val / k for key, val in stats.items()}

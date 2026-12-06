@@ -1,0 +1,5 @@
+<configuration>
+  <net-file value="C:\Users\Ishaan\Desktop\MARL\visualization\sumo_assets\cross.net.xml"/>
+  <time><step-length value="1"/></time>
+  <processing><no-step-log value="true"/></processing>
+</configuration>

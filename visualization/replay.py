@@ -26,7 +26,6 @@ from collections import deque
 from typing import Dict, List, Optional
 
 import numpy as np
-import traci
 
 from environments.mixed_motive_env import (ACTION_ASSIST, ACTION_CONTRIBUTE,
                                            ACTION_EXPLOIT, ACTION_IDLE,
@@ -212,6 +211,7 @@ def _panel_state(snap) -> Dict:
 def replay_in_sumo(record: Dict, work_dir: str, gui: bool = False,
                    extra_args: Optional[List[str]] = None) -> Dict:
     """Run the recorded choreography through a live SUMO simulation."""
+    import traci  # optional dependency: only the live TraCI path needs it
     from visualization.sumo_network import find_sumo_binary
 
     os.makedirs(work_dir, exist_ok=True)
